@@ -3,6 +3,19 @@
 Status of the RL / path-planning nodes in `~/husky_ws` (`husky_rl`, `husky_control`). Build rules are in
 [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]].
 
+## You need several terminals
+
+The RL tests need **3–4 simultaneous SSH sessions** to balto — one terminal per node, plus one to publish and one to echo. Do **not** try to do it all in one window: each node runs in the foreground and blocks its terminal, so you'll get confused.
+
+Open each terminal with `ssh robot@192.168.0.69`, then in **every** one activate the venv and source the workspace (see [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]]) before running anything.
+
+| Terminal | Purpose |
+|----------|---------|
+| 1 | Run a node (e.g. `lambda_node`) |
+| 2 | Run another node (e.g. `rl_policy`) |
+| 3 | Publish test input (`ros2 topic pub ...`) |
+| 4 | Echo the output (`ros2 topic echo ...`) |
+
 ## Status
 
 | Node | Status |

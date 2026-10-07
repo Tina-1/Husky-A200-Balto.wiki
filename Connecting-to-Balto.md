@@ -13,6 +13,8 @@ ssh robot@192.168.0.69
 
 *(to do)* — record balto's `ROS_DOMAIN_ID`.
 
+> **Tip:** you will often need **several SSH sessions at once** — see [[RL Nodes|RL-Nodes]] for the RL tests (3–4 terminals).
+
 ## Check the robot's topics
 
 On the onboard PC (with the [[venv activated|ROS-2-Jazzy-on-the-Onboard-PC]]):
