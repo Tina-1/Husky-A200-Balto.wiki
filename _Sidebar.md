@@ -14,8 +14,7 @@
 
 **Tutorials**
 - [[Testing Basic Functions|Testing-Basic-Functions]]
-- [[Driving with teleop_twist_keyboard|Driving-with-teleop-twist-keyboard]]
-- [[Arrow-Key Driving (Laptop)|Driving-with-the-Arrow-Keys]]
+- [[Driving with the Keyboard|Driving-with-the-Keyboard]]
 
 ---
 [Main repo](https://github.com/Tina-1/Husky-A200-Balto)
