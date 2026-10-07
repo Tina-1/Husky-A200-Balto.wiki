@@ -1,11 +1,10 @@
 # Driving with the Arrow Keys from a Laptop
 
 Optional: drive balto from a Windows laptop with our package `husky_key_teleop`
-(entry point `arrow_teleop`), which lives in `~/ros2_ws/src` in **WSL Ubuntu-22.04 with ROS 2 Humble**.
+(entry point `arrow_teleop`), which lives in `~/ros2_ws/src` in **WSL Ubuntu-24.04 with ROS 2 Jazzy** — the same ROS 2 version as balto.
 Go through the [[Safety Checklist|Safety-Checklist]] first.
 
-> **Note:** balto runs Jazzy and this laptop runs Humble — see [[Known Issues|Known-Issues]].
-> If the laptop can't talk to the robot, the teleop script can also be run on the
+> **Note:** if the laptop can't talk to the robot, the teleop script can also be run on the
 > onboard PC itself.
 
 ## Laptop setup: WSL networking
