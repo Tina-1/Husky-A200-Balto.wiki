@@ -1,7 +1,7 @@
 # Husky A200 Balto Wiki
 
 Welcome! This wiki holds the documents for our Clearpath Husky A200 robot, **balto**: how it
-is set up, how to connect to it from a laptop, and how to drive it.
+is set up, how to connect to it, and how to test and drive it.
 
 ## Overview and Introduction
 
@@ -11,8 +11,7 @@ is set up, how to connect to it from a laptop, and how to drive it.
 
 ## Installation
 
-- [[ROS 2 Humble on WSL|ROS-2-Humble-on-WSL]]
-- [[WSL Networking|WSL-Networking]]
+- [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]]
 
 ## Connecting to the Robot
 
@@ -21,4 +20,5 @@ is set up, how to connect to it from a laptop, and how to drive it.
 
 ## Tutorials
 
-- [[Driving with the Arrow Keys|Driving-with-the-Arrow-Keys]]
+- [[Testing Basic Functions|Testing-Basic-Functions]]
+- [[Driving with the Arrow Keys from a Laptop|Driving-with-the-Arrow-Keys]]

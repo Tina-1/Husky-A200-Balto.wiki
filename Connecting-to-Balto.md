@@ -1,16 +1,24 @@
 # Connecting to Balto
 
-1. Make sure the laptop and balto are on the **same network**.
-2. Make sure both use the same `ROS_DOMAIN_ID`.
-3. Check that [[WSL Networking|WSL-Networking]] is set up.
-4. List the robot's topics:
+## Log in to the onboard PC
 
-   ```bash
-   source /opt/ros/humble/setup.bash
-   ros2 topic list
-   ```
+*(to do)* — how to reach balto's onboard PC, e.g.:
 
-   You should see the robot's topics. On Clearpath robots they are usually namespaced,
-   e.g. `/a200_XXXX/cmd_vel` — note the exact name.
+```bash
+ssh <user>@<balto-ip>
+```
 
-*(to do)* — record balto's network name / IP, its `ROS_DOMAIN_ID`, and its real topic namespace.
+Record balto's IP / hostname, the user name, and its `ROS_DOMAIN_ID`.
+
+## Check the robot's topics
+
+On the onboard PC (with the [[venv activated|ROS-2-Jazzy-on-the-Onboard-PC]]):
+
+```bash
+ros2 topic list
+```
+
+On Clearpath robots the topics are usually namespaced, e.g. `/a200_XXXX/cmd_vel` —
+note the exact name.
+
+*(to do)* — record balto's real topic namespace.

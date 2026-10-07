@@ -6,15 +6,15 @@
 - [[Known Issues|Known-Issues]]
 
 **Installation**
-- [[ROS 2 Humble on WSL|ROS-2-Humble-on-WSL]]
-- [[WSL Networking|WSL-Networking]]
+- [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]]
 
 **Connecting to the Robot**
 - [[Connecting to Balto|Connecting-to-Balto]]
 - [[Safety Checklist|Safety-Checklist]]
 
 **Tutorials**
-- [[Driving with the Arrow Keys|Driving-with-the-Arrow-Keys]]
+- [[Testing Basic Functions|Testing-Basic-Functions]]
+- [[Arrow-Key Driving (Laptop)|Driving-with-the-Arrow-Keys]]
 
 ---
 [Main repo](https://github.com/Tina-1/Husky-A200-Balto)
