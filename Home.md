@@ -21,4 +21,5 @@ is set up, how to connect to it, and how to test and drive it.
 ## Tutorials
 
 - [[Testing Basic Functions|Testing-Basic-Functions]]
+- [[Driving with teleop_twist_keyboard|Driving-with-teleop-twist-keyboard]]
 - [[Driving with the Arrow Keys from a Laptop|Driving-with-the-Arrow-Keys]]

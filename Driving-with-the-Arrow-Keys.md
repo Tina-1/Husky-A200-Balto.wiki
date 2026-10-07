@@ -33,7 +33,7 @@ same network and use the same `ROS_DOMAIN_ID`.
 2. Start the teleop, pointing it at the robot's `cmd_vel` topic:
 
    ```bash
-   ros2 run husky_key_teleop arrow_teleop --ros-args -p cmd_vel_topic:=/a200_XXXX/cmd_vel
+   ros2 run husky_key_teleop arrow_teleop --ros-args -p cmd_vel_topic:=/a200_0681/cmd_vel -p stamped:=true
    ```
 
 ## Keys
@@ -60,8 +60,7 @@ Hold an arrow to move, let go to stop (the robot stops ~0.35 s after the last ke
 | `publish_rate` | `20.0` | Hz |
 | `hold_timeout` | `0.35` | s without a keypress before stopping |
 
-If the robot doesn't move, try `-p stamped:=true` — Jazzy-based Clearpath setups expect
-`TwistStamped`. Check with `ros2 topic info /a200_XXXX/cmd_vel`.
+Balto's `cmd_vel` is `TwistStamped`, so pass `-p stamped:=true` or the robot ignores everything. Check with `ros2 topic info /a200_0681/cmd_vel`.
 
 ## References
 
