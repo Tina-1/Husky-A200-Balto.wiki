@@ -21,7 +21,4 @@ On the onboard PC (with the [[venv activated|ROS-2-Jazzy-on-the-Onboard-PC]]):
 ros2 topic list
 ```
 
-On Clearpath robots the topics are usually namespaced, e.g. `/a200_0681/cmd_vel` —
-note the exact name.
-
-*(to do)* — record balto's real topic namespace.
+Balto's topics are namespaced under `/a200_0681`, e.g. `/a200_0681/cmd_vel`.
