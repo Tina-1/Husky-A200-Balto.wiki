@@ -7,6 +7,7 @@
 
 **Installation**
 - [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]]
+- [[Sensors Installation|Sensors-Installation]]
 
 **Connecting to the Robot**
 - [[Connecting to Balto|Connecting-to-Balto]]

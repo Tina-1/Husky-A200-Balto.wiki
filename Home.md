@@ -12,6 +12,7 @@ is set up, how to connect to it, and how to test and drive it.
 ## Installation
 
 - [[ROS 2 Jazzy on the Onboard PC|ROS-2-Jazzy-on-the-Onboard-PC]]
+- [[Sensors Installation|Sensors-Installation]]
 
 ## Connecting to the Robot
 
