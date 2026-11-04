@@ -17,6 +17,7 @@
 - [[Testing Basic Functions|Testing-Basic-Functions]]
 - [[Driving with the Keyboard|Driving-with-the-Keyboard]]
 - [[RL Nodes|RL-Nodes]]
+- [[Simulation Setup|Simulation-Setup]]
 
 ---
 [Main repo](https://github.com/Tina-1/Husky-A200-Balto)
